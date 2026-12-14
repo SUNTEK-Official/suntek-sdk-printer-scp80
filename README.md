@@ -194,7 +194,6 @@ shasum -a 256 -c SHA256SUMS.txt
 - **Changelog**: [CHANGELOG.md](./CHANGELOG.md)
 - **Developer Documentation Portal**: [suntek-docs](https://github.com/SUNTEK-Official/suntek-docs)
 - **Technical Support**: [support@suntekai.com](mailto:support@suntekai.com)
-- **Bug Reports**: [Open an Issue](https://github.com/SUNTEK-Official/.github/issues/new/choose)
 - **Security Disclosures**: See [SECURITY.md](https://github.com/SUNTEK-Official/.github/blob/main/SECURITY.md) or email [support@suntekai.com](mailto:support@suntekai.com)
 
 ---
